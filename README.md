@@ -6,6 +6,8 @@
 
 在使用 `@arcgis/core` (v5.0.10) 与固定版本的 Webpack (5.88.2) 构建项目时，存在已知的兼容性问题。
 
+关联的issue： https://community.esri.com/t5/arcgis-javascript-maps-sdk-questions/syntax-error-in-sceneview-js/td-p/1687261
+
 ## 项目结构
 
 ```
